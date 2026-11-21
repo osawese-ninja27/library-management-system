@@ -9,6 +9,7 @@ const NAV_ITEMS = [
   { label: "Users", icon: Users, path: "/admin/users" },
   { label: "Borrowed Books", icon: ClipboardList, path: "/admin/borrowed" },
   { label: "Change Password", icon: KeyRound, path: "/admin/password" },
+  { label: "Cover Finder", icon: Book, path: "/admin/cover-finder" },
 ];
 
 export default function AdminLayout() {
