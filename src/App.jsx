@@ -17,7 +17,7 @@ import ManageCategories from "./pages/admin/ManageCategories/ManageCategories";
 import ManageUsers from "./pages/admin/ManageUsers/ManageUsers";
 import BorrowedBooks from "./pages/admin/BorrowedBooks/BorrowedBooks";
 import ChangePassword from "./pages/admin/ChangePassword/ChangePassword";
-import CoverFinder from './pages/admin/CoverFinder/CoverFinder';
+
 
 function App() {
   return (
@@ -49,7 +49,6 @@ function App() {
           <Route path="users" element={<ManageUsers />} />
           <Route path="borrowed" element={<BorrowedBooks />} />
           <Route path="password" element={<ChangePassword />} />
-          <Route path="cover-finder" element={<CoverFinder />} />
         </Route>
       </Route>
 
